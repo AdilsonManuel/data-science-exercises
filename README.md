@@ -19,4 +19,4 @@ Este repositório contém exercícios práticos em **Python, SQL, Estatística e
 - Criar portfólio prático para carreira em Data Science/Backend
 
 ---
-🚀 Autor: [Teu Nome]
+🚀 Autor: [Adilson Zumba Manuel]
